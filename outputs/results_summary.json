@@ -1,0 +1,31 @@
+{
+  "dataset": "Pima Indians Diabetes (Kaggle: uciml/pima-indians-diabetes-database)",
+  "rows_raw": 768,
+  "rows_train": 614,
+  "rows_test": 154,
+  "synthetic_rows": 500,
+  "seed": 42,
+  "results": [
+    {
+      "model": "1. Real data only (baseline)",
+      "accuracy": 0.7403,
+      "precision": 0.6522,
+      "recall": 0.5556,
+      "f1": 0.6
+    },
+    {
+      "model": "2. Synthetic data only",
+      "accuracy": 0.6948,
+      "precision": 0.5574,
+      "recall": 0.6296,
+      "f1": 0.5913
+    },
+    {
+      "model": "3. Real + synthetic",
+      "accuracy": 0.7532,
+      "precision": 0.6538,
+      "recall": 0.6296,
+      "f1": 0.6415
+    }
+  ]
+}

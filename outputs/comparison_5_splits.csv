@@ -1,0 +1,4 @@
+model,accuracy_mean,accuracy_std,recall_mean
+1. Real data only (baseline),0.774,0.0251,0.5778
+2. Synthetic data only,0.7351,0.0264,0.6481
+3. Real + synthetic,0.7649,0.0126,0.6296
